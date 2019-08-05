@@ -20,7 +20,7 @@
 
 **notes_parser.py:** Downloads only the latest notes, then parses all downloaded notes. It is mostly safe to interrupt this script, as long as the actual download has happened.
 
-**pandorica.py:** Runs the entire pipeline. In general, avoid running this script and use Jenkins so that logs persist in Jenkins. (It does have the miniscule advantage over Jenkins that it only checks the Elasticsearch connection once instead of three times, but on the order of time magnitudes we're dealing with, this is entirely negligible.)
+**pandorica.py:** Runs the entire pipeline. In general, avoid running this script manually and use Jenkins. This ensures that logs persist in Jenkins and all the HTML files end up downloaded to a folder with permissions such that the Jenkins agent can access them. (Raw Python does have the miniscule advantage over Jenkins that it only checks the Elasticsearch connection once instead of three times, but on the order of time magnitudes we're dealing with, this is entirely negligible, and it's entirely not worth the headache of trying to make sure Jenkins remains happy with the state of the database and the downloaded files.)
 
 **scraper.py:** Don't run directly--contains the engtools scraper class which you can include in other things.
 
