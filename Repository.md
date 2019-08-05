@@ -7,10 +7,10 @@
 
 **notes_parser.py:** Downloads only the latest notes, then parses all downloaded notes. It is mostly safe to interrupt this script, as long as the actual download has happened.
 
-**pandorica.py** Runs the entire pipeline. In general, avoid running this script and use Jenkins so that logs persist in Jenkins.
+**pandorica.py:** Runs the entire pipeline. In general, avoid running this script and use Jenkins so that logs persist in Jenkins.
 
-**scraper.py** Don't run directly--contains the engtools scraper class which you can include in other things.
+**scraper.py:** Don't run directly--contains the engtools scraper class which you can include in other things.
 
-**setup.py** Don't run directly--allows the src directory to be `pip install`ed.
+**setup.py:** Don't run directly--allows the src directory to be `pip install`ed.
 
-**to_file_parser.py** Built for the POC team. Downloads the latest version notes off the firewall and parses out a subset of the added domains to a text file. None of this interacts with Elasticsearch.
+**to_file_parser.py:** Built for the POC team. Downloads the latest version notes off the firewall and parses out a subset of the added domains to a text file. None of this interacts with Elasticsearch.
