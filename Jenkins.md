@@ -4,7 +4,7 @@ The SP-Solutions Jenkins server automates running the code daily and testing it 
 ## Background
 The run_pandorica job on the SP-Solutions Jenkins server runs in a master-slave configuration with an agent configured on the SafeNetworking server. At each step, we source the virtual environment first, then run part of the test. The major steps are equivalent to simply running `python src/pandorica.py`, but I run each file separately in the Jenkins job to isolate each piece (for rerunning, analysis of failure, etc.).
 
-The job runs twice daily to make sure that despite possible variance in when AV updates are deployed, we always promptly parse and write the latest update to Elasticsearch.
+The job runs twice daily to make sure that despite possible variance in when AV updates are deployed, we always promptly parse and write the latest update to Elasticsearch. Note that it is always safe to run this script more times than necessary--nothing bad will happen except we might eat more of your compute time. (Also don't try to run multiple instances in parallel; that's probably bad. You might be able to tag and residence-interval at the same time, but I would strongly recommend against it because race conditions are almost guaranteed to happen.)
 
 This job is configured through `pandorica/Jenkinsfile`.
 ## Process
