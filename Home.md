@@ -1,1 +1,1 @@
-Welcome to the pandorica wiki!
+Please forward any questions about Pandorica that are not answered in this wiki to the author or the SP-Solutions team at Palo Alto Networks.
