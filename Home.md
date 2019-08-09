@@ -2,7 +2,7 @@
 Why, exactly, do we swap certain DNS C2 domains in and out of Palo Alto Networks firewalls daily? Pandorica provides insight into this question and others by collecting this data from Palo Alto's daily antivirus release notes, aggregating it, and displaying it in Kibana dashboards.
 
 ## Pipeline overview
-At a high level, these are the steps involved in the Pandorica pipeline.
+These are the steps involved in the Pandorica pipeline.
 * **Download notes:** Get the latest AV update notes from the internal PAN engineering tools server. We determine which version is the latest version by asking a firewall configured to download latest AV updates daily.
 * **Parse notes:** Parse out added/removed domains and their associated threat headers. Write each to the Elasticsearch database.
 * **Tag domains:** Find all untagged and non-generic domains in Elasticsearch. Ask AutoFocus for the first tag associated with each and write it back to Elasticsearch.
